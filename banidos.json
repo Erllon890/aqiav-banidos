@@ -1,5 +1,10 @@
 {
- "versao": 1,
- "banidos": [],
- "assinatura": "MEQCIClpg8sCi9/l2xA9pO3WvIPkwzGrZKz77Wdo+CWcnic5AiADjGAR8arT1Bsxutup+czP+aLDAC8+f2GK1MxHPuQj7A=="
+ "versao": 2,
+ "banidos": [
+  {
+   "id": "73924837489",
+   "nivel": 2
+  }
+ ],
+ "assinatura": "MEYCIQC9xyln7jL/YhrIU8KXesgtE0CkbakowA53146R/LA/ogIhAOUv91y5Wom3+nKXuebuwqInxA5Y+08H1BFBBi3qgpcZ"
 }
